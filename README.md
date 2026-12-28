@@ -12,7 +12,7 @@ Website katalog layanan robot chatbot WhatsApp. Dibuat dengan HTML, CSS, dan Jav
 ## Wajib dilakukan sebelum dipublikasikan
 
 1. Buka `script.js`.
-2. Cari `whatsappNumber: "6282278793732"`.
+2. Cari `whatsappNumber`.
 3. Ganti dengan nomor WhatsApp admin RYZEE dalam format internasional, tanpa `+`, spasi, atau tanda hubung. Contoh: `6281234567890`.
 4. Simpan file.
 
@@ -58,8 +58,8 @@ Cara paling mudah: buka `index.html` di browser. Untuk pengalaman lokal yang leb
 
 ## Harga paket yang dikonfigurasi
 
-- Starter: Rp25.000
-- Pro: Rp50.000
-- Business: Rp100.000
+- Starter: Rp10.000
+- Pro: Rp35.000
+- Business: Rp50.000
 
 Harga ditampilkan tanpa periode penagihan karena periode belum ditentukan. Konfirmasikan masa aktif dan detail layanan kepada pelanggan melalui WhatsApp.
