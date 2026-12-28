@@ -1,23 +1,65 @@
-# RYZEE Store
+# RYZEE STORE
 
-A responsive, static storefront starter for RYZEE.
+Website katalog layanan robot chatbot WhatsApp. Dibuat dengan HTML, CSS, dan JavaScript murni sehingga tidak memerlukan proses build atau database.
 
-## Run locally
-Open `index.html` in a browser, or run a local server from this folder:
-- `python3 -m http.server 3000`
-- Visit `http://localhost:3000`
+## Isi folder
 
-## Deploy to Vercel (no build command needed)
-1. Create a GitHub account if you don't already have one.
-2. Create a new GitHub repository named `ryzee-store`.
-3. Upload `index.html`, `style.css`, and `script.js` to the repository root.
-4. Sign in at https://vercel.com and choose **Add New → Project**.
-5. Import the `ryzee-store` GitHub repository.
-6. Leave Framework Preset as **Other**. Leave Build Command and Output Directory blank (or use `.` as the output directory if prompted).
-7. Select **Deploy**. Vercel will give you a public `*.vercel.app` URL.
+- `index.html` — struktur halaman dan konten berbahasa Indonesia.
+- `style.css` — desain responsif untuk desktop dan ponsel.
+- `script.js` — tautan pemesanan WhatsApp dan menu navigasi.
+- `vercel.json` — konfigurasi deployment Vercel.
 
-## Before taking real orders
-This is a front-end demo. The cart works in the browser and persists with local storage, but checkout, payments, inventory, customer accounts, order emails, and newsletter storage are not connected. Connect a payment/order backend (for example, a supported payment provider and server-side order handling) before accepting payments. Replace sample products, prices, photos, contact email, and store policies with your real information.
+## Wajib dilakukan sebelum dipublikasikan
 
-## Edit products
-Update the `products` array near the top of `script.js`. Each product has `id`, `name`, `category`, `price` (Indonesian rupiah number), `tag`, and `image`.
+1. Buka `script.js`.
+2. Cari `whatsappNumber: "6282278793732"`.
+3. Ganti dengan nomor WhatsApp admin RYZEE dalam format internasional, tanpa `+`, spasi, atau tanda hubung. Contoh: `6281234567890`.
+4. Simpan file.
+
+Nomor WhatsApp admin yang sudah dikonfigurasi: 6282278793732. Semua tombol pemesanan akan mengarah ke nomor tersebut.
+
+## Menjalankan di komputer
+
+Cara paling mudah: buka `index.html` di browser. Untuk pengalaman lokal yang lebih konsisten, jalankan server statis, misalnya ekstensi Live Server di Visual Studio Code.
+
+## Deploy ke Vercel
+
+### Cara A — lewat GitHub (disarankan)
+
+1. Ekstrak ZIP ini.
+2. Buat repository baru di https://github.com.
+3. Upload seluruh isi folder (pastikan `index.html` ada di root repository).
+4. Masuk ke https://vercel.com dan login.
+5. Pilih **Add New → Project**.
+6. Import repository GitHub yang berisi RYZEE STORE.
+7. Pada Framework Preset pilih **Other**. Build Command dan Output Directory dapat dibiarkan kosong/default untuk situs statis ini.
+8. Klik **Deploy**.
+9. Setelah selesai, Vercel akan memberikan alamat seperti `nama-project.vercel.app`.
+
+### Cara B — lewat dashboard Vercel
+
+1. Login ke Vercel.
+2. Buat project baru dan pilih opsi import/deploy project sesuai pilihan yang tersedia di dashboard.
+3. Jika menggunakan Vercel CLI, pasang Node.js terlebih dahulu, lalu jalankan `npm i -g vercel`.
+4. Buka terminal di folder project, jalankan `vercel`, ikuti instruksi, lalu jalankan `vercel --prod` untuk deployment production.
+
+## Mengubah konten
+
+- Nama, teks, paket, FAQ: edit `index.html`.
+- Warna, ukuran, layout: edit `style.css`.
+- Nomor WhatsApp dan teks pesan otomatis: edit `script.js`.
+
+## Catatan
+
+- Website ini belum memiliki checkout, database, login admin, atau pembayaran otomatis. Pemesanan dilakukan dengan membuka WhatsApp.
+- Harga paket sengaja ditulis “Hubungi admin” agar tidak mengarang harga layanan.
+- Desain dan susunan konten dibuat sebagai implementasi orisinal dengan inspirasi umum dari pola toko digital, bukan menyalin aset atau kode situs referensi.
+
+
+## Harga paket yang dikonfigurasi
+
+- Starter: Rp25.000
+- Pro: Rp50.000
+- Business: Rp100.000
+
+Harga ditampilkan tanpa periode penagihan karena periode belum ditentukan. Konfirmasikan masa aktif dan detail layanan kepada pelanggan melalui WhatsApp.

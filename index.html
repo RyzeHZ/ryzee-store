@@ -1,88 +1,136 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#f7f7f4" />
-  <meta name="description" content="RYZEE — considered essentials for everyday living." />
-  <title>RYZEE — Everyday, Elevated</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090914">
+  <meta name="description" content="RYZE STORE menyediakan layanan robot WhatsApp untuk membantu bisnis membalas pelanggan lebih cepat.">
+  <title>RYZE STORE — VinceBOT WhatsApp</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="announcement">Complimentary shipping on orders over Rp750.000</div>
-  <header class="header">
-    <a class="wordmark" href="#" aria-label="RYZEE home">RYZEE<span>.</span></a>
-    <nav class="nav" aria-label="Main navigation">
-      <a href="#shop">Shop</a><a href="#story">Our story</a><a href="#newsletter">Journal</a>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#beranda" aria-label="RYZE STORE beranda"><span class="brand-mark">R</span><span>RYZE<span class="brand-muted">STORE</span></span></a>
+    <nav id="navMenu" class="nav-links">
+      <a href="#fitur">Fitur</a><a href="#paket">Paket</a><a href="#faq">FAQ</a>
     </nav>
-    <div class="header-actions">
-      <button class="icon-btn search-toggle" aria-label="Search products" title="Search">⌕</button>
-      <button class="cart-trigger" aria-label="Open shopping bag">Bag <span id="cart-count">0</span></button>
-      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
-    </div>
+    <a class="button button-small button-outline nav-cta" href="#paket">Lihat Paket <span>↗</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">☰</button>
   </header>
 
   <main>
-    <section class="hero">
+    <section class="hero section-wrap" id="beranda">
       <div class="hero-copy">
-        <p class="eyebrow">THE EVERYDAY EDIT · VOL. 01</p>
-        <h1>Good things.<br><em>Well chosen.</em></h1>
-        <p class="hero-description">A thoughtful collection of everyday essentials, selected to make the ordinary feel a little more extraordinary.</p>
-        <a class="button button-dark" href="#shop">Explore the collection <span>↗</span></a>
-        <div class="hero-note"><span class="note-line"></span> LESS, BUT BETTER.</div>
+        <div class="eyebrow"><span class="live-dot"></span> SMART WHATSAPP AUTOMATION</div>
+        <h1>Botmu aktif.<br><span class="gradient-text">Grupmu tetap terlayani.</span></h1>
+        <p class="hero-description">Kenalkan robot VinceBOT WhatsApp dari RYZE. Bantu memenuhi kebutuhan anda, pantau grup tetap terjaga, download sosial media, kirim informasi, dll.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#paket">Jelajahi Paket <span>→</span></a>
+          <a class="button button-ghost" href="#fitur">Pelajari Fitur</a>
+        </div>
+        <div class="hero-proof"><div class="avatar-stack"><i>R</i><i>W</i><i>AI</i></div><span>Solusi praktis untuk penjaga grup whatsapp. </span></div>
       </div>
       <div class="hero-visual">
-        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1300&q=85" alt="Minimal wristwatch on a warm neutral background" />
-        <div class="image-tag"><span>01 / 04</span><b>Objects for living</b></div>
-      </div>
-      <div class="hero-side">CURATED FOR YOUR EVERYDAY — 2026</div>
-    </section>
-
-    <section class="ticker" aria-label="Store values">
-      <span>THOUGHTFUL DESIGN</span><i>✳</i><span>MADE TO BE USED</span><i>✳</i><span>DETAILS THAT MATTER</span><i>✳</i><span>THOUGHTFUL DESIGN</span>
-    </section>
-
-    <section class="shop-section" id="shop">
-      <div class="section-heading">
-        <div><p class="eyebrow">THE RYZEE SELECTION</p><h2>Find your <em>everyday.</em></h2></div>
-        <p>Useful pieces. Timeless feel.<br>Made to fit right into your life.</p>
-      </div>
-      <div class="shop-toolbar">
-        <div class="filters" role="group" aria-label="Filter products">
-          <button class="filter active" data-filter="All">All pieces <span>04</span></button>
-          <button class="filter" data-filter="Accessories">Accessories</button>
-          <button class="filter" data-filter="Lifestyle">Lifestyle</button>
+        <div class="visual-glow"></div>
+        <div class="chat-window">
+          <div class="chat-head"><div class="chat-avatar">WA</div><div><strong>VinceBOT</strong><small><span class="live-dot"></span> Online • Bot aktif</small></div><span class="more">•••</span></div>
+          <div class="chat-body">
+            <div class="chat-date">HARI INI</div>
+            <div class="bubble bubble-in">Halo, saya mau tanya tentang layanan kamu.</div>
+            <div class="bubble bubble-out">Halo! 👋 Selamat datang di layanan kami. Ada yang bisa kami bantu?</div>
+            <div class="bubble bubble-in">Bisa jelaskan pilihan paketnya?</div>
+            <div class="bubble bubble-out">Tentu! Ada paket Starter, Pro, dan Business. Mau saya bantu pilih yang cocok?</div>
+            <div class="typing"><i></i><i></i><i></i></div>
+          </div>
+          <div class="chat-input"><span>Ketik pesan...</span><b>➤</b></div>
         </div>
-        <label class="sort-label">SORT BY <select id="sort"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></label>
+        <div class="floating-card float-top"><span class="float-icon">✦</span><div><strong>Respon lebih praktis</strong><small>Alur chat otomatis</small></div></div>
+        <div class="floating-card float-bottom"><span class="status-check">✓</span><div><strong>Bot siap membantu</strong><small>Atur sesuai kebutuhan</small></div></div>
       </div>
-      <div class="product-grid" id="product-grid"></div>
     </section>
 
-    <section class="manifesto" id="story">
-      <div class="manifesto-image"><img src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=1200&q=85" alt="Quiet, minimal interior with carefully chosen objects"></div>
-      <div class="manifesto-copy"><p class="eyebrow">A NOTE FROM RYZEE</p><h2>Make room for<br><em>what matters.</em></h2><p>We believe the best things don't need to shout. RYZEE is a place for considered finds, clean design, and pieces that earn their place in your everyday.</p><a class="text-link" href="#newsletter">A little more about us <span>↗</span></a></div>
+    <section class="stats section-wrap">
+      <div><strong>24/7</strong><span>Siap melayani</span></div><div><strong>⚡</strong><span>Respon lebih cepat</span></div><div><strong>◎</strong><span>Alur dapat disesuaikan</span></div><div><strong>JS.</strong><span>Berbasis Baileys</span></div>
     </section>
 
-    <section class="newsletter" id="newsletter">
-      <p class="eyebrow">STAY IN THE LOOP</p><h2>Good finds, <em>occasionally.</em></h2>
-      <p>New arrivals, thoughtful notes, and a little inspiration. No noise.</p>
-      <form id="newsletter-form"><input type="email" placeholder="Your email address" aria-label="Your email address" required><button type="submit">Sign me up ↗</button></form>
-      <small id="newsletter-message">By subscribing, you agree to receive updates from RYZEE.</small>
+    <section class="section-wrap feature-section" id="fitur">
+      <div class="section-heading"><div class="eyebrow">KENAPA VINCEBOT?</div><h2>Chat lebih tertata,<br><span class="gradient-text">grup lebih fokus.</span></h2><p>Kurangi pekerjaan berulang dan bantu member menemukan informasi yang mereka butuhkan.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-icon purple">✧</div><h3>Balasan otomatis</h3><p>Siapkan jawaban untuk pertanyaan yang sering masuk agar pelanggan mendapat informasi dengan cepat.</p><span class="card-number">01 / AUTOMATION</span></article>
+        <article class="feature-card"><div class="feature-icon blue">⌘</div><h3>Menu interaktif</h3><p>Berikan pilihan menu dan arahkan pelanggan ke informasi atau layanan yang sesuai.</p><span class="card-number">02 / EXPERIENCE</span></article>
+        <article class="feature-card"><div class="feature-icon pink">↗</div><h3>Alur sesuai bisnis</h3><p>Atur pesan sambutan, informasi produk, dan alur percakapan sesuai kebutuhan operasionalmu.</p><span class="card-number">03 / FLEXIBILITY</span></article>
+      </div>
     </section>
+
+    <section class="pricing-section" id="paket">
+      <div class="section-wrap">
+        <div class="pricing-heading"><div><div class="eyebrow">• JADI BOT</div><h2>Paket yang pas<br><span class="gradient-text">untukmu.</span></h2></div><p>Mulai dari kebutuhan dasar hingga otomatisasi yang lebih lengkap. Hubungi admin untuk detail dan penyesuaian.</p></div>
+        <div class="pricing-grid">
+          <article class="price-card">
+            <div class="plan-top"><span class="plan-label">START FROM HERE</span><span class="plan-icon">◌</span></div>
+            <h3>Starter</h3><p class="plan-desc">Perfect for testing and small projects.</p>
+            <div class="price">Rp10.000</div><div class="price-note">For detail via WhatsApp</div>
+            <ul>
+              <li>7 Days</li>
+              <li>Owner 1</li>
+              <li>Customize</li>
+              <li>5000 Response</li>
+            </ul>
+            <a class="button button-card" data-package="Starter" href="#">Tanya Paket <span>→</span></a>
+          </article>
+          <article class="price-card price-featured">
+            <div class="popular-tag">POPULER CHOICES</div>
+            <div class="plan-top"><span class="plan-label">FOR ACTIVE GROUPS</span><span class="plan-icon">✦</span></div>
+            <h3>Pro</h3><p class="plan-desc">Ideal for growing teams and professionals.</p>
+            <div class="price">Rp35.000</div><div class="price-note">For detail via WhatsApp</div>
+            <ul>
+              <li>15 Days</li>
+              <li>Owner 3</li>
+              <li>Popular</li>
+              <li>Customize</li>
+              <li>100000 Response</li>
+            </ul>
+            <a class="button button-primary button-card" data-package="Pro" href="#">Tanya Paket <span>→</span></a>
+          </article>
+          <article class="price-card">
+            <div class="plan-top"><span class="plan-label">SPECIAL NEEDS</span><span class="plan-icon">◇</span></div>
+            <h3>Turbo</h3><p class="plan-desc">For power users who need maximum performance.</p>
+            <div class="price">Rp50.000</div><div class="price-note">For detail via WhatsApp</div>
+            <ul>
+              <li>30 Days</li>
+              <li>Owner 5</li>
+              <li>Customize</li>
+              <li>250000 Response</li>
+            </ul>
+            <a class="button button-card" data-package="Business" href="#">Tanya Paket <span>→</span></a>
+          </article>
+        </div>
+        <p class="pricing-footnote">* Ketersediaan fitur, biaya, masa aktif, dan ketentuan layanan dikonfirmasi oleh admin sebelum pemesanan.</p>
+      </div>
+    </section>
+
+    <section class="section-wrap process-section">
+      <div class="section-heading"><div class="eyebrow">CARA PEMESANAN</div><h2>Mulai dalam <span class="gradient-text">3 langkah.</span></h2></div>
+      <div class="steps"><div class="step"><span>01</span><div><h3>Pilih paket</h3><p>Tentukan paket yang paling mendekati kebutuhan bisnismu.</p></div></div><div class="step"><span>02</span><div><h3>Chat via WhatsApp</h3><p>Admin membantu menjelaskan fitur, harga, dan kebutuhan konfigurasi.</p></div></div><div class="step"><span>03</span><div><h3>Konfirmasi & mulai</h3><p>Setujui detail pesanan, lalu ikuti proses setup yang disepakati.</p></div></div></div>
+    </section>
+
+    <section class="section-wrap faq-section" id="faq">
+      <div class="section-heading"><div class="eyebrow">FAQ</div><h2>Yang sering <span class="gradient-text">ditanyakan.</span></h2></div>
+      <div class="faq-list">
+        <details><summary>Apakah chatbot bisa disesuaikan dengan bisnis saya?<span>＋</span></summary><p>Bisa. Detail alur, menu, dan pesan dibahas bersama admin berdasarkan kebutuhan serta paket yang dipilih.</p></details>
+        <details><summary>Bagaimana cara memesan layanan VinceBOT?<span>＋</span></summary><p>Pilih paket, lalu tekan tombol WhatsApp. Admin akan membantu konsultasi dan konfirmasi pesanan.</p></details>
+        <details><summary>Apakah ada biaya berlangganan?<span>＋</span></summary><p>Biaya, masa aktif, dan ketentuan layanan bergantung pada konfigurasi. Silakan konfirmasi langsung kepada admin sebelum memesan.</p></details>
+        <details><summary>Apakah pembayaran dilakukan di website?<span>＋</span></summary><p>Tidak. Untuk saat ini pemesanan dan pembahasan pembayaran dilakukan langsung melalui WhatsApp admin.</p></details>
+      </div>
+    </section>
+
+    <section class="section-wrap closing-cta"><div class="cta-panel"><div class="eyebrow">READY TO AUTOMATE?</div><h2>Siap bikin chat grupmu<br>lebih <span class="gradient-text">produktif?</span></h2><p>Ceritakan kebutuhanmu. Tim VINCEBOT siap membantu menemukan solusi yang tepat.</p><a class="button button-primary" id="mainWhatsapp" href="#">Chat via WhatsApp <span>↗</span></a><div class="cta-orb"></div></div></section>
   </main>
-
-  <footer class="footer"><a class="wordmark" href="#">RYZEE<span>.</span></a><p>Everyday, elevated.</p><div><a href="#shop">Shop</a><a href="#story">About</a><a href="mailto:hello@ryzee.store">Contact</a></div><small>© <span id="year"></span> RYZEE. Made for the everyday.</small></footer>
-
-  <div class="overlay" id="overlay"></div>
-  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping bag" aria-hidden="true">
-    <div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your bag <span id="drawer-count">(0)</span></h2></div><button id="close-cart" class="close-btn" aria-label="Close bag">×</button></div>
-    <div id="cart-items" class="cart-items"><p class="empty-cart">Your bag is waiting for something good.</p></div>
-    <div class="drawer-bottom"><div class="subtotal"><span>Subtotal</span><b id="subtotal">Rp0</b></div><p>Shipping and taxes calculated at checkout.</p><button id="checkout" class="button button-dark full">Continue to checkout ↗</button><small>Demo storefront: checkout is not connected yet.</small></div>
-  </aside>
-  <div class="toast" id="toast" role="status"></div>
+  <footer class="footer"><a class="brand" href="#beranda"><span class="brand-mark">R</span><span>RYZE<span class="brand-muted">STORE</span></span></a><span>© <span id="year"></span> RYZE STORE. Dibuat untuk bisnis yang terus berkembang.</span><a href="#beranda">Kembali ke atas ↑</a></footer>
   <script src="script.js"></script>
 </body>
 </html>
